@@ -1,0 +1,14 @@
+{
+  "universities": [
+    {"id": 1, "name": "TATU", "region": "Toshkent", "type": "Davlat", "url": "https://tuit.uz", "selector": "qabul-2026"},
+    {"id": 2, "name": "SamDU", "region": "Samarqand", "type": "Davlat", "url": "https://samdu.uz", "selector": "admission"},
+    {"id": 3, "name": "AndMADI", "region": "Andijon", "type": "Davlat", "url": "https://andmadi.uz", "selector": "abituriyent"},
+    {"id": 4, "name": "BuxDU", "region": "Buxoro", "type": "Davlat", "url": "https://buxdu.uz", "selector": "qabul"},
+    {"id": 5, "name": "Karsu", "region": "Qoraqalpog'iston", "type": "Davlat", "url": "https://karsu.uz", "selector": "admission"},
+    {"id": 6, "name": "FerPI", "region": "Farg'ona", "type": "Davlat", "url": "https://ferpi.uz", "selector": "news"},
+    {"id": 7, "name": "NamDU", "region": "Namangan", "type": "Davlat", "url": "https://namdu.uz", "selector": "qabul"},
+    {"id": 8, "name": "TerSU", "region": "Surxondaryo", "type": "Davlat", "url": "https://tersu.uz", "selector": "abituriyent"},
+    {"id": 9, "name": "GulDU", "region": "Sirdaryo", "type": "Davlat", "url": "https://guldu.uz", "selector": "admission"},
+    {"id": 10, "name": "JizPI", "region": "Jizzax", "type": "Davlat", "url": "https://jizpi.uz", "selector": "qabul"}
+  ]
+}
