@@ -2,4 +2,4 @@ python-telegram-bot
 requests
 flask
 aiohttp
-beautifulsoup4s
+beautifulsoup4
